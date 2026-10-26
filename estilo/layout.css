@@ -147,8 +147,13 @@ section:has(article + article) > h3 {
         align-items: center;
     }
 
-    /*Especificidad: 001, 001*/
-    video, audio {
+        /*Especificidad: 001, 001, 001, 001*/
+    video, audio, select, textarea {
         max-width: 100%;
+    }
+
+    /*Especificidad: 001*/
+    fieldset {
+        min-width: 0;
     }
 }
