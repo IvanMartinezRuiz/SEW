@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<etapa xmlns="http://www.uniovi.es"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.uniovi.es etapa.xsd">
+	<nombre>Puçol a Xeraco</nombre>
+	<numero>8</numero>
+	<longitud unidades="km">171.0</longitud>
+	<fecha>2026-08-29</fecha>
+	<tiempo_ganador>PT3H47M06S</tiempo_ganador>
+	<velocidad_media unidades="km/h">45.18</velocidad_media>
+	<desnivel unidades="m">1281</desnivel>
+	<salida>Puçol</salida>
+	<llegada>Xeraco</llegada>
+	<tipo>Llana</tipo>
+
+	<referencias>
+		<referencia>https://www.pucol.es</referencia>
+		<referencia>https://www.xeraco.eu</referencia>
+		<referencia>https://www.dival.es</referencia>
+	</referencias>
+
+	<fotografias>
+		<fotografia>imagenEtapa.jpg</fotografia>
+		<fotografia>imagenMeta.jpg</fotografia>
+		<fotografia>imagenXeraco.jpg</fotografia>
+	</fotografias>
+
+	<videos>
+		<video>camaraLenta.mp4</video>
+		<video>peloton.mp4</video>
+	</videos>
+
+	<podcasts>
+		<podcast>bicycle.mp3</podcast>
+	</podcasts>
+
+	<coordenadas_salida>
+		<longitud_geo unidades="grados">-0.267833</longitud_geo>
+		<latitud_geo unidades="grados">39.607583</latitud_geo>
+		<altitud unidades="m">16</altitud>
+	</coordenadas_salida>
+
+	<coordenadas_meta>
+		<longitud_geo unidades="grados">-0.192306</longitud_geo>
+		<latitud_geo unidades="grados">39.043167</latitud_geo>
+		<altitud unidades="m">10</altitud>
+	</coordenadas_meta>
+
+	<hitos>
+		<hito>
+			<nombre_hito>Simat de Valldigna</nombre_hito>
+			<tipo_hito>Sprint intermedio</tipo_hito>
+			<longitud_geo unidades="grados">-0.3125</longitud_geo>
+			<latitud_geo unidades="grados">39.0436</latitud_geo>
+			<altitud unidades="m">52</altitud>
+			<distancia unidades="km">137.4</distancia>
+		</hito>
+		<hito>
+			<nombre_hito>Puerto de Barx</nombre_hito>
+			<tipo_hito>Puerto de montaña</tipo_hito>
+			<longitud_geo unidades="grados">-0.3014</longitud_geo>
+			<latitud_geo unidades="grados">39.0153</latitud_geo>
+			<altitud unidades="m">319</altitud>
+			<distancia unidades="km">143.6</distancia>
+		</hito>
+	</hitos>
+
+	<puntos_anonimos>
+		<punto>
+			<nombre_punto>El Puig de Santa Maria</nombre_punto>
+			<longitud_geo unidades="grados">-0.3031</longitud_geo>
+			<latitud_geo unidades="grados">39.5886</latitud_geo>
+			<altitud unidades="m">20</altitud>
+			<distancia unidades="km">4.5</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Rafelbunyol</nombre_punto>
+			<longitud_geo unidades="grados">-0.3325</longitud_geo>
+			<latitud_geo unidades="grados">39.5898</latitud_geo>
+			<altitud unidades="m">35</altitud>
+			<distancia unidades="km">8.2</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Moncada</nombre_punto>
+			<longitud_geo unidades="grados">-0.3956</longitud_geo>
+			<latitud_geo unidades="grados">39.5458</latitud_geo>
+			<altitud unidades="m">33</altitud>
+			<distancia unidades="km">13.7</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Bétera</nombre_punto>
+			<longitud_geo unidades="grados">-0.4586</longitud_geo>
+			<latitud_geo unidades="grados">39.5919</latitud_geo>
+			<altitud unidades="m">120</altitud>
+			<distancia unidades="km">19.8</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Nàquera</nombre_punto>
+			<longitud_geo unidades="grados">-0.4239</longitud_geo>
+			<latitud_geo unidades="grados">39.6575</latitud_geo>
+			<altitud unidades="m">177</altitud>
+			<distancia unidades="km">26.5</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Serra</nombre_punto>
+			<longitud_geo unidades="grados">-0.4289</longitud_geo>
+			<latitud_geo unidades="grados">39.6847</latitud_geo>
+			<altitud unidades="m">330</altitud>
+			<distancia unidades="km">31.2</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Pobla de Vallbona</nombre_punto>
+			<longitud_geo unidades="grados">-0.5531</longitud_geo>
+			<latitud_geo unidades="grados">39.5925</latitud_geo>
+			<altitud unidades="m">102</altitud>
+			<distancia unidades="km">38.0</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Riba-roja de Túria</nombre_punto>
+			<longitud_geo unidades="grados">-0.5672</longitud_geo>
+			<latitud_geo unidades="grados">39.5469</latitud_geo>
+			<altitud unidades="m">97</altitud>
+			<distancia unidades="km">45.4</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Loriguilla</nombre_punto>
+			<longitud_geo unidades="grados">-0.5722</longitud_geo>
+			<latitud_geo unidades="grados">39.4931</latitud_geo>
+			<altitud unidades="m">110</altitud>
+			<distancia unidades="km">52.8</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Cheste</nombre_punto>
+			<longitud_geo unidades="grados">-0.6833</longitud_geo>
+			<latitud_geo unidades="grados">39.4939</latitud_geo>
+			<altitud unidades="m">209</altitud>
+			<distancia unidades="km">62.1</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Chiva</nombre_punto>
+			<longitud_geo unidades="grados">-0.7183</longitud_geo>
+			<latitud_geo unidades="grados">39.4725</latitud_geo>
+			<altitud unidades="m">270</altitud>
+			<distancia unidades="km">68.4</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Godelleta</nombre_punto>
+			<longitud_geo unidades="grados">-0.6872</longitud_geo>
+			<latitud_geo unidades="grados">39.4214</latitud_geo>
+			<altitud unidades="m">266</altitud>
+			<distancia unidades="km">76.0</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Turís</nombre_punto>
+			<longitud_geo unidades="grados">-0.7111</longitud_geo>
+			<latitud_geo unidades="grados">39.3892</latitud_geo>
+			<altitud unidades="m">270</altitud>
+			<distancia unidades="km">83.5</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Montroy</nombre_punto>
+			<longitud_geo unidades="grados">-0.6139</longitud_geo>
+			<latitud_geo unidades="grados">39.3392</latitud_geo>
+			<altitud unidades="m">145</altitud>
+			<distancia unidades="km">92.0</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Real de Montroi</nombre_punto>
+			<longitud_geo unidades="grados">-0.6075</longitud_geo>
+			<latitud_geo unidades="grados">39.3347</latitud_geo>
+			<altitud unidades="m">135</altitud>
+			<distancia unidades="km">95.1</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Catadau</nombre_punto>
+			<longitud_geo unidades="grados">-0.6128</longitud_geo>
+			<latitud_geo unidades="grados">39.2764</latitud_geo>
+			<altitud unidades="m">94</altitud>
+			<distancia unidades="km">103.5</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Carlet</nombre_punto>
+			<longitud_geo unidades="grados">-0.5217</longitud_geo>
+			<latitud_geo unidades="grados">39.2272</latitud_geo>
+			<altitud unidades="m">48</altitud>
+			<distancia unidades="km">109.0</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Algemesí</nombre_punto>
+			<longitud_geo unidades="grados">-0.4361</longitud_geo>
+			<latitud_geo unidades="grados">39.1897</latitud_geo>
+			<altitud unidades="m">22</altitud>
+			<distancia unidades="km">113.9</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Alzira</nombre_punto>
+			<longitud_geo unidades="grados">-0.4344</longitud_geo>
+			<latitud_geo unidades="grados">39.1517</latitud_geo>
+			<altitud unidades="m">24</altitud>
+			<distancia unidades="km">119.7</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Tavernes de la Valldigna</nombre_punto>
+			<longitud_geo unidades="grados">-0.2667</longitud_geo>
+			<latitud_geo unidades="grados">39.0722</latitud_geo>
+			<altitud unidades="m">15</altitud>
+			<distancia unidades="km">158.0</distancia>
+		</punto>
+		<punto>
+			<nombre_punto>Xeraco Platja</nombre_punto>
+			<longitud_geo unidades="grados">-0.2015</longitud_geo>
+			<latitud_geo unidades="grados">39.0512</latitud_geo>
+			<altitud unidades="m">5</altitud>
+			<distancia unidades="km">167.3</distancia>
+		</punto>
+	</puntos_anonimos>
+
+	<clasificacion_etapa>
+		<ciclista_etapa>
+			<posicion>1</posicion>
+			<nombre_ciclista>Bryan Coquard</nombre_ciclista>
+			<equipo>Cofidis</equipo>
+			<tiempo>PT3H47M06S</tiempo>
+		</ciclista_etapa>
+		<ciclista_etapa>
+			<posicion>2</posicion>
+			<nombre_ciclista>Mads Pedersen</nombre_ciclista>
+			<equipo>Lidl - Trek</equipo>
+			<tiempo>PT3H47M06S</tiempo>
+			<diferencia>PT0S</diferencia>
+		</ciclista_etapa>
+		<ciclista_etapa>
+			<posicion>3</posicion>
+			<nombre_ciclista>Jordi Meeus</nombre_ciclista>
+			<equipo>Red Bull - Bora - Hansgrohe</equipo>
+			<tiempo>PT3H47M06S</tiempo>
+			<diferencia>PT0S</diferencia>
+		</ciclista_etapa>
+	</clasificacion_etapa>
+
+	<clasificacion_general>
+		<ciclista_general>
+			<posicion>1</posicion>
+			<nombre_ciclista>Enric Mas</nombre_ciclista>
+			<equipo>Movistar Team</equipo>
+			<tiempo>PT23H24M00S</tiempo>
+		</ciclista_general>
+		<ciclista_general>
+			<posicion>2</posicion>
+			<nombre_ciclista>Felix Gall</nombre_ciclista>
+			<equipo>Decathlon CMA CGM Team</equipo>
+			<tiempo>PT23H25M11S</tiempo>
+			<diferencia>PT1M11S</diferencia>
+		</ciclista_general>
+		<ciclista_general>
+			<posicion>3</posicion>
+			<nombre_ciclista>Primoz Roglic</nombre_ciclista>
+			<equipo>Red Bull - Bora - Hansgrohe</equipo>
+			<tiempo>PT23H25M33S</tiempo>
+			<diferencia>PT1M33S</diferencia>
+		</ciclista_general>
+	</clasificacion_general>
+
+	<clasificacion_equipos>
+		<equipo_clasificacion>
+			<posicion>1</posicion>
+			<nombre_equipo>Team Visma | Lease a Bike</nombre_equipo>
+			<tiempo>PT11H21M18S</tiempo>
+		</equipo_clasificacion>
+		<equipo_clasificacion>
+			<posicion>2</posicion>
+			<nombre_equipo>XDS Astana Team</nombre_equipo>
+			<tiempo>PT11H21M18S</tiempo>
+			<diferencia>PT0S</diferencia>
+		</equipo_clasificacion>
+		<equipo_clasificacion>
+			<posicion>3</posicion>
+			<nombre_equipo>Cofidis</nombre_equipo>
+			<tiempo>PT11H21M18S</tiempo>
+			<diferencia>PT0S</diferencia>
+		</equipo_clasificacion>
+	</clasificacion_equipos>
+</etapa>

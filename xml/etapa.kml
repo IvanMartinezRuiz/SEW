@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+    <Document>
+        <name>Puçol a Xeraco</name>
+        <description>Ruta generada a partir de XML mediante XPath</description>
+
+        <Style id="puntoRojo">
+            <IconStyle>
+                <color>ff0000ff</color>
+                <scale>1.2</scale>
+                <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/red-pushpin.png</href></Icon>
+            </IconStyle>
+        </Style>
+        <Style id="puntoVerde">
+            <IconStyle>
+                <color>ff00ff00</color>
+                <scale>1.1</scale>
+                <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/grn-pushpin.png</href></Icon>
+            </IconStyle>
+        </Style>
+        <Style id="puntoAzul">
+            <IconStyle>
+                <color>ffff0000</color>
+                <scale>1.1</scale>
+                <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/blue-pushpin.png</href></Icon>
+            </IconStyle>
+        </Style>
+        <Style id="puntoAmarillo">
+            <IconStyle>
+                <color>ff00ffff</color>
+                <scale>0.8</scale>
+                <Icon><href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href></Icon>
+            </IconStyle>
+        </Style>
+        <Style id="lineaRuta">
+            <LineStyle>
+                <color>ff00ffff</color>
+                <width>4</width>
+            </LineStyle>
+        </Style>
+    
+
+        <Placemark>
+            <name>Salida: Puçol</name>
+            <description>Punto de salida oficial</description>
+            <styleUrl>#puntoRojo</styleUrl>
+            <Point>
+                <coordinates>-0.267833,39.607583,16</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Simat de Valldigna</name>
+            <description>Tipo: Sprint intermedio | Distancia: 137.4 km | Altitud: 52 m</description>
+            <styleUrl>#puntoAzul</styleUrl>
+            <Point>
+                <coordinates>-0.3125,39.0436,52</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Puerto de Barx</name>
+            <description>Tipo: Puerto de montaña | Distancia: 143.6 km | Altitud: 319 m</description>
+            <styleUrl>#puntoVerde</styleUrl>
+            <Point>
+                <coordinates>-0.3014,39.0153,319</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>El Puig de Santa Maria</name>
+            <description>Distancia: 4.5 km | Altitud: 20 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.3031,39.5886,20</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Rafelbunyol</name>
+            <description>Distancia: 8.2 km | Altitud: 35 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.3325,39.5898,35</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Moncada</name>
+            <description>Distancia: 13.7 km | Altitud: 33 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.3956,39.5458,33</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Bétera</name>
+            <description>Distancia: 19.8 km | Altitud: 120 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.4586,39.5919,120</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Nàquera</name>
+            <description>Distancia: 26.5 km | Altitud: 177 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.4239,39.6575,177</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Serra</name>
+            <description>Distancia: 31.2 km | Altitud: 330 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.4289,39.6847,330</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Pobla de Vallbona</name>
+            <description>Distancia: 38.0 km | Altitud: 102 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.5531,39.5925,102</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Riba-roja de Túria</name>
+            <description>Distancia: 45.4 km | Altitud: 97 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.5672,39.5469,97</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Loriguilla</name>
+            <description>Distancia: 52.8 km | Altitud: 110 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.5722,39.4931,110</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Cheste</name>
+            <description>Distancia: 62.1 km | Altitud: 209 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.6833,39.4939,209</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Chiva</name>
+            <description>Distancia: 68.4 km | Altitud: 270 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.7183,39.4725,270</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Godelleta</name>
+            <description>Distancia: 76.0 km | Altitud: 266 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.6872,39.4214,266</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Turís</name>
+            <description>Distancia: 83.5 km | Altitud: 270 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.7111,39.3892,270</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Montroy</name>
+            <description>Distancia: 92.0 km | Altitud: 145 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.6139,39.3392,145</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Real de Montroi</name>
+            <description>Distancia: 95.1 km | Altitud: 135 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.6075,39.3347,135</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Catadau</name>
+            <description>Distancia: 103.5 km | Altitud: 94 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.6128,39.2764,94</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Carlet</name>
+            <description>Distancia: 109.0 km | Altitud: 48 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.5217,39.2272,48</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Algemesí</name>
+            <description>Distancia: 113.9 km | Altitud: 22 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.4361,39.1897,22</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Alzira</name>
+            <description>Distancia: 119.7 km | Altitud: 24 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.4344,39.1517,24</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Tavernes de la Valldigna</name>
+            <description>Distancia: 158.0 km | Altitud: 15 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.2667,39.0722,15</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Xeraco Platja</name>
+            <description>Distancia: 167.3 km | Altitud: 5 m</description>
+            <styleUrl>#puntoAmarillo</styleUrl>
+            <Point>
+                <coordinates>-0.2015,39.0512,5</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Meta: Xeraco</name>
+            <description>Punto de meta oficial</description>
+            <styleUrl>#puntoRojo</styleUrl>
+            <Point>
+                <coordinates>-0.192306,39.043167,10</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark>
+            <name>Recorrido de la Etapa</name>
+            <styleUrl>#lineaRuta</styleUrl>
+            <LineString>
+                <extrude>1</extrude>
+                <tessellate>1</tessellate>
+                <coordinates>
+                    -0.267833,39.607583,16 -0.3031,39.5886,20 -0.3325,39.5898,35 -0.3956,39.5458,33 -0.4586,39.5919,120 -0.4239,39.6575,177 -0.4289,39.6847,330 -0.5531,39.5925,102 -0.5672,39.5469,97 -0.5722,39.4931,110 -0.6833,39.4939,209 -0.7183,39.4725,270 -0.6872,39.4214,266 -0.7111,39.3892,270 -0.6139,39.3392,145 -0.6075,39.3347,135 -0.6128,39.2764,94 -0.5217,39.2272,48 -0.4361,39.1897,22 -0.4344,39.1517,24 -0.2667,39.0722,15 -0.2015,39.0512,5 -0.192306,39.043167,10
+                </coordinates>
+            </LineString>
+        </Placemark>
+    </Document>
+</kml>

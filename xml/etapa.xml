@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+<etapa>
+    <nombre>Puçol a Xeraco</nombre>
+    <numero>8</numero>
+    <longitud unidades="km">171.0</longitud>
+    <fecha>2026-08-29</fecha>
+    <tiempo_ganador>3:47:06</tiempo_ganador>
+    <velocidad_media unidades="km/h">45.18</velocidad_media>
+    <desnivel unidades="m">1281</desnivel>
+    <salida>Puçol</salida>
+    <llegada>Xeraco</llegada>
+    <tipo>llana</tipo>
+    
+    <referencias>
+        <referencia>https://www.pucol.es</referencia>
+        <referencia>https://www.xeraco.eu</referencia>
+        <referencia>https://www.dival.es</referencia>
+    </referencias>
+    
+    <fotografias>
+        <fotografia>imagenEtapa.jpg</fotografia>
+        <fotografia>imagenMeta.jpg</fotografia>
+        <fotografia>imagenXeraco.jpg</fotografia>
+    </fotografias>
+    
+    <videos>
+        <video>camaraLenta.mp4</video>
+        <video>peloton.mp4</video>
+    </videos>
+    
+    <podcasts>
+        <podcast>bicycle.mp3</podcast>
+    </podcasts>
+    
+    <!-- Coordenadas oficiales PPO Salida (Camí la Mar, Puçol) -->
+    <coordenadas_salida>
+        <longitud_geo unidades="grados">-0.267833</longitud_geo>
+        <latitud_geo unidades="grados">39.607583</latitud_geo>
+        <altitud unidades="m">16</altitud>
+    </coordenadas_salida>
+    
+    <!-- Coordenadas oficiales PPO Meta (Carrer Arnau de Vilanova, Xeraco) -->
+    <coordenadas_meta>
+        <longitud_geo unidades="grados">-0.192306</longitud_geo>
+        <latitud_geo unidades="grados">39.043167</latitud_geo>
+        <altitud unidades="m">10</altitud>
+    </coordenadas_meta>
+    
+    <hitos>
+        <hito>
+            <nombre_hito>Simat de Valldigna</nombre_hito>
+            <tipo_hito>Sprint bonificado</tipo_hito>
+            <longitud_geo unidades="grados">-0.3125</longitud_geo>
+            <latitud_geo unidades="grados">39.0436</latitud_geo>
+            <altitud unidades="m">52</altitud>
+            <distancia unidades="km">137.4</distancia>
+        </hito>
+        <hito>
+            <nombre_hito>Puerto de Barx</nombre_hito>
+            <tipo_hito>3ª categoría</tipo_hito>
+            <longitud_geo unidades="grados">-0.3014</longitud_geo>
+            <latitud_geo unidades="grados">39.0153</latitud_geo>
+            <altitud unidades="m">319</altitud>
+            <distancia unidades="km">143.6</distancia>
+        </hito>
+    </hitos>
+    
+    <puntos_anonimos>
+        <punto>
+            <nombre_punto>Moncada</nombre_punto>
+            <longitud_geo unidades="grados">-0.3956</longitud_geo>
+            <latitud_geo unidades="grados">39.5458</latitud_geo>
+            <altitud unidades="m">33</altitud>
+            <distancia unidades="km">13.7</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>Nàquera</nombre_punto>
+            <longitud_geo unidades="grados">-0.4239</longitud_geo>
+            <latitud_geo unidades="grados">39.6575</latitud_geo>
+            <altitud unidades="m">177</altitud>
+            <distancia unidades="km">26.5</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>Riba-roja de Túria</nombre_punto>
+            <longitud_geo unidades="grados">-0.5672</longitud_geo>
+            <latitud_geo unidades="grados">39.5469</latitud_geo>
+            <altitud unidades="m">97</altitud>
+            <distancia unidades="km">45.4</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>Cheste</nombre_punto>
+            <longitud_geo unidades="grados">-0.6833</longitud_geo>
+            <latitud_geo unidades="grados">39.4939</latitud_geo>
+            <altitud unidades="m">209</altitud>
+            <distancia unidades="km">62.1</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>Algemesí</nombre_punto>
+            <longitud_geo unidades="grados">-0.4361</longitud_geo>
+            <latitud_geo unidades="grados">39.1897</latitud_geo>
+            <altitud unidades="m">22</altitud>
+            <distancia unidades="km">113.9</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>Alzira</nombre_punto>
+            <longitud_geo unidades="grados">-0.4344</longitud_geo>
+            <latitud_geo unidades="grados">39.1517</latitud_geo>
+            <altitud unidades="m">24</altitud>
+            <distancia unidades="km">119.7</distancia>
+        </punto>
+    </puntos_anonimos>
+    
+    <clasificacion_etapa>
+        <ciclista_etapa>
+            <posicion>1</posicion>
+            <nombre_ciclista>Bryan Coquard</nombre_ciclista>
+            <equipo>Cofidis</equipo>
+            <tiempo>3:47:06</tiempo>
+        </ciclista_etapa>
+        <ciclista_etapa>
+            <posicion>2</posicion>
+            <nombre_ciclista>Mads Pedersen</nombre_ciclista>
+            <equipo>Lidl - Trek</equipo>
+            <tiempo>3:47:06</tiempo>
+            <diferencia>+0:00</diferencia>
+        </ciclista_etapa>
+        <ciclista_etapa>
+            <posicion>3</posicion>
+            <nombre_ciclista>Jordi Meeus</nombre_ciclista>
+            <equipo>Red Bull - Bora - Hansgrohe</equipo>
+            <tiempo>3:47:06</tiempo>
+            <diferencia>+0:00</diferencia>
+        </ciclista_etapa>
+    </clasificacion_etapa>
+    
+    <clasificacion_general>
+        <ciclista_general>
+            <posicion>1</posicion>
+            <nombre_ciclista>Enric Mas</nombre_ciclista>
+            <equipo>Movistar Team</equipo>
+            <tiempo>23:24:00</tiempo>
+        </ciclista_general>
+        <ciclista_general>
+            <posicion>2</posicion>
+            <nombre_ciclista>Felix Gall</nombre_ciclista>
+            <equipo>Decathlon CMA CGM Team</equipo>
+            <tiempo>23:25:11</tiempo>
+            <diferencia>+1:11</diferencia>
+        </ciclista_general>
+        <ciclista_general>
+            <posicion>3</posicion>
+            <nombre_ciclista>Primoz Roglic</nombre_ciclista>
+            <equipo>Red Bull - Bora - Hansgrohe</equipo>
+            <tiempo>23:25:33</tiempo>
+            <diferencia>+1:33</diferencia>
+        </ciclista_general>
+    </clasificacion_general>
+    
+    <clasificacion_equipos>
+        <equipo_clasificacion>
+            <posicion>1</posicion>
+            <nombre_equipo>Team Visma | Lease a Bike</nombre_equipo>
+            <tiempo>11:21:18</tiempo>
+        </equipo_clasificacion>
+        <equipo_clasificacion>
+            <posicion>2</posicion>
+            <nombre_equipo>XDS Astana Team</nombre_equipo>
+            <tiempo>11:21:18</tiempo>
+            <diferencia>+0:00</diferencia>
+        </equipo_clasificacion>
+        <equipo_clasificacion>
+            <posicion>3</posicion>
+            <nombre_equipo>Cofidis</nombre_equipo>
+            <tiempo>11:21:18</tiempo>
+            <diferencia>+0:00</diferencia>
+        </equipo_clasificacion>
+    </clasificacion_equipos>
+</etapa>
