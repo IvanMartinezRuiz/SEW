@@ -152,8 +152,8 @@ section:has(article + article) > h3 {
         max-width: 100%;
     }
 
-    /*Especificidad: 001*/
-    fieldset {
+        /*Especificidad: 001, 001*/
+    main, fieldset {
         min-width: 0;
     }
 }
