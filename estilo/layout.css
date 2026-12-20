@@ -16,10 +16,11 @@ body {
     display: grid;
     grid-template-areas:
         "cabecera"
+        "herramientas"
         "migas"
         "contenido"
         "pie";
-    grid-template-rows: auto auto 1fr auto;
+    grid-template-rows: auto auto auto 1fr auto;
 }
 
 /*Especificidad: 001*/
@@ -42,8 +43,28 @@ header > nav > a {
     padding: 0.5em;
 }
 
+/*Especificidad: 002*/
+header > button {
+    display: none;
+}
+
+/*Especificidad: 002*/
+div:has(search) {
+    grid-area: herramientas;
+    justify-self: end;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    margin: 0.5em 1em;
+}
+
+/*Especificidad: 001*/
+search {
+    border: 0.1em solid var(--color-secundario);
+}
+
 /*Especificidad: 003*/
-body > header + nav {
+body > div + nav {
     grid-area: migas;
     padding: 0 1em;
 }
@@ -108,6 +129,12 @@ section:has(article + article) > h3 {
     grid-column: 1 / -1;
 }
 
+/*Especificidad: 002*/
+main > div {
+    width: 80%;
+    height: 25em;
+}
+
 /* Tablets: ancho igual o inferior a 1024 px */
 @media (max-width: 1024px) {
 
@@ -116,8 +143,8 @@ section:has(article + article) > h3 {
         grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
     }
 
-    /*Especificidad: 001*/
-    header {
+    /*Especificidad: 001, 002*/
+    header, div:has(search) {
         flex-direction: column;
     }
 
@@ -125,10 +152,24 @@ section:has(article + article) > h3 {
     header > nav {
         align-self: stretch;
         justify-content: space-around;
+        display: none; /*ADVERTENCIA: redefinición de la propiedad con valor original flex */
+    }
+
+    /*Especificidad: 011*/
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    /*Especificidad: 002*/
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.5em;
     }
 
     /*Especificidad: 003*/
-    body > header + nav {
+    body > div + nav {
         display: none;
     }
 }
@@ -147,13 +188,34 @@ section:has(article + article) > h3 {
         align-items: center;
     }
 
-        /*Especificidad: 001, 001, 001, 001*/
-    video, audio, select, textarea {
+    /*Especificidad: 001, 001, 001, 001, 001*/
+    img, video, audio, select, textarea {
         max-width: 100%;
     }
 
-        /*Especificidad: 001, 001*/
+    /*Especificidad: 001, 001*/
+    img, video {
+        height: auto;
+    }
+
+    /*Especificidad: 002*/
+    main > div {
+        width: 100%; /*ADVERTENCIA: redefinición de la propiedad con valor original 80% */
+    }
+
+    /*Especificidad: 003*/
+    article h2 + img {
+        width: 100%;
+        height: auto;
+    }
+
+    /*Especificidad: 001, 001*/
     main, fieldset {
         min-width: 0;
     }
-}
+
+    /*Especificidad: 001*/
+    pre {
+        overflow-x: auto;
+    }
+}

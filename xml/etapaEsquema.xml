@@ -20,18 +20,18 @@
 	</referencias>
 
 	<fotografias>
-		<fotografia>imagenEtapa.jpg</fotografia>
-		<fotografia>imagenMeta.jpg</fotografia>
-		<fotografia>imagenXeraco.jpg</fotografia>
+		<fotografia>multimedia/imagenEtapa.jpg</fotografia>
+		<fotografia>multimedia/imagenMeta.jpg</fotografia>
+		<fotografia>multimedia/imagenXeraco.jpg</fotografia>
 	</fotografias>
 
 	<videos>
-		<video>camaraLenta.mp4</video>
-		<video>peloton.mp4</video>
+		<video>multimedia/camaraLenta.mp4</video>
+		<video>multimedia/peloton.mp4</video>
 	</videos>
 
 	<podcasts>
-		<podcast>bicycle.mp3</podcast>
+		<podcast>multimedia/bicycle.mp3</podcast>
 	</podcasts>
 
 	<coordenadas_salida>

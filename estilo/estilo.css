@@ -70,19 +70,19 @@ th {
 }
 
 /*Especificidad: 003*/
-header + nav > ol {
+div + nav > ol {
     font-size: 0.8em;
     list-style: none;
     padding-left: 0;
 }
 
 /*Especificidad: 004*/
-header + nav > ol > li {
+div + nav > ol > li {
     display: inline;
 }
 
 /*Especificidad: 014*/
-header + nav > ol > li:last-child {
+div + nav > ol > li:last-child {
     font-weight: bold;
 }
 
@@ -100,4 +100,9 @@ section:has(picture) li:nth-child(3) {
 /*Especificidad: 013*/
 section:has(picture) li:nth-child(4) {
     font-weight: bold;
+}
+
+/*Especificidad: 011*/
+input[type="search"] {
+    border: none;
 }
