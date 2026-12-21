@@ -1,0 +1,222 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Ivan Martinez Ruiz*/
+/*  Correo electrónico (uniovi): UO308392@uniovi.es */
+/*  Grupo de laboratorio: 5              */
+/* ***************************************/
+
+/*Especificidad: 001*/
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas:
+        "cabecera"
+        "herramientas"
+        "migas"
+        "contenido"
+        "pie";
+    grid-template-rows: auto auto auto 1fr auto;
+}
+
+/*Especificidad: 001*/
+header {
+    grid-area: cabecera;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1em;
+}
+
+/*Especificidad: 002*/
+header > nav {
+    display: flex;
+    gap: 0.5em;
+}
+
+/*Especificidad: 003*/
+header > nav > a {
+    padding: 0.5em;
+}
+
+/*Especificidad: 002*/
+header > button {
+    display: none;
+}
+
+/*Especificidad: 002*/
+div:has(search) {
+    grid-area: herramientas;
+    justify-self: end;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    margin: 0.5em 1em;
+}
+
+/*Especificidad: 001*/
+search {
+    border: 0.1em solid var(--color-secundario);
+}
+
+/*Especificidad: 003*/
+body > div + nav {
+    grid-area: migas;
+    padding: 0 1em;
+}
+
+/*Especificidad: 001*/
+main {
+    grid-area: contenido;
+    padding: 0 1em;
+}
+
+/*Especificidad: 001*/
+footer {
+    grid-area: pie;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1em;
+}
+
+/*Especificidad: 002*/
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/*Especificidad: 003*/
+section:has(picture) > h3 {
+    flex-basis: 100%;
+}
+
+/*Especificidad: 003*/
+section:has(picture) > picture {
+    order: 1;
+}
+
+/*Especificidad: 003*/
+section:has(picture) > ul {
+    order: 2;
+    list-style: none;
+}
+
+/*Especificidad: 002*/
+section:has(video) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/*Especificidad: 003*/
+section:has(article + article) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/*Especificidad: 004*/
+section:has(article + article) > h3 {
+    grid-column: 1 / -1;
+}
+
+/*Especificidad: 002*/
+main > div {
+    width: 80%;
+    height: 25em;
+}
+
+/* Tablets: ancho igual o inferior a 1024 px */
+@media (max-width: 1024px) {
+
+    /*Especificidad: 003*/
+    section:has(article + article) {
+        grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+    }
+
+    /*Especificidad: 001, 002*/
+    header, div:has(search) {
+        flex-direction: column;
+    }
+
+    /*Especificidad: 002*/
+    header > nav {
+        align-self: stretch;
+        justify-content: space-around;
+        display: none; /*ADVERTENCIA: redefinición de la propiedad con valor original flex */
+    }
+
+    /*Especificidad: 011*/
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    /*Especificidad: 002*/
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.5em;
+    }
+
+    /*Especificidad: 003*/
+    body > div + nav {
+        display: none;
+    }
+}
+
+/* Móviles: ancho igual o inferior a 768 px */
+@media (max-width: 768px) {
+
+    /*Especificidad: 003*/
+    section:has(article + article) {
+        grid-template-columns: 1fr; /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+    }
+
+    /*Especificidad: 002*/
+    header > nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /*Especificidad: 001, 001, 001, 001, 001*/
+    img, video, audio, select, textarea {
+        max-width: 100%;
+    }
+
+    /*Especificidad: 001, 001*/
+    img, video {
+        height: auto;
+    }
+
+    /*Especificidad: 002*/
+    main > div {
+        width: 100%; /*ADVERTENCIA: redefinición de la propiedad con valor original 80% */
+    }
+
+    /*Especificidad: 003*/
+    article h2 + img {
+        width: 100%;
+        height: auto;
+    }
+
+    /*Especificidad: 001, 001*/
+    main, fieldset {
+        min-width: 0;
+    }
+
+    /*Especificidad: 001*/
+    pre {
+        overflow-x: auto;
+        font-size: 0.75em;
+    }
+}

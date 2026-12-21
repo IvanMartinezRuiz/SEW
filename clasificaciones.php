@@ -32,7 +32,7 @@ $contenidoMain = $controlador->obtenerContenidoMain();
     <!-- contenido de clasificaciones.php -->
     <header>
         <h1><a href="index.html" title="Página principal del proyecto LaVuelta2026">LaVuelta2026</a></h1>
-        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰ Menú</button>
         <nav>
             <a href="index.html" title="Página principal del proyecto LaVuelta2026">Inicio</a>
             <a href="ciclista.html" title="Información sobre el ciclista">Ciclista</a>
@@ -48,7 +48,7 @@ $contenidoMain = $controlador->obtenerContenidoMain();
     <div>
         <search aria-label="Buscador">
             <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
-            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+            <input type="search" id="busqueda" aria-label="Buscar en la página" placeholder="Buscar en la página…" />
         </search>
         <a href="php/admin.php" title="Zona de administración de LaVuelta2026"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
     </div>
@@ -69,4 +69,4 @@ $contenidoMain = $controlador->obtenerContenidoMain();
         </address>
     </footer>
 </body>
-</html>
+</html>
